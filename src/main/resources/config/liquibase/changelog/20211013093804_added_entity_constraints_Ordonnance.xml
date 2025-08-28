@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<databaseChangeLog
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.3.xsd">
+    <!--
+        Added the constraints for entity Ordonnance.
+    -->
+    <changeSet id="20211013093804-2" author="jhipster">
+
+        <addForeignKeyConstraint baseColumnNames="beneficiaire_id"
+                                 baseTableName="ordonnance"
+                                 constraintName="fk_ordonnance__beneficiaire_id"
+                                 referencedColumnNames="id"
+                                 referencedTableName="beneficiaire"/>
+
+        <addForeignKeyConstraint baseColumnNames="prestataire_soin_id"
+                                 baseTableName="ordonnance"
+                                 constraintName="fk_ordonnance__prestataire_soin_id"
+                                 referencedColumnNames="id"
+                                 referencedTableName="prestataire_soin"/>
+
+        <addForeignKeyConstraint baseColumnNames="visite_id"
+                                 baseTableName="ordonnance"
+                                 constraintName="fk_ordonnance__visite_id"
+                                 referencedColumnNames="id"
+                                 referencedTableName="visite"/>
+    </changeSet>
+</databaseChangeLog>

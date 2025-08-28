@@ -1,0 +1,52 @@
+{
+  "name": "BonPharmacie",
+  "fields": [
+    {
+      "fieldName": "numeroBon",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "userInsertId",
+      "fieldType": "Long"
+    },
+    {
+      "fieldName": "userUpdateId",
+      "fieldType": "Long"
+    },
+    {
+      "fieldName": "dateInsert",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "dateUpdate",
+      "fieldType": "Instant"
+    }
+  ],
+  "relationships": [
+    {
+      "relationshipType": "many-to-one",
+      "otherEntityName": "pharmacie",
+      "otherEntityRelationshipName": "bonPharmacie",
+      "relationshipName": "pharmacie"
+    },
+    {
+      "relationshipType": "many-to-one",
+      "otherEntityName": "beneficiaire",
+      "otherEntityRelationshipName": "bonPharmacie",
+      "relationshipName": "beneficiaire"
+    }
+  ],
+  "entityTableName": "bon_pharmacie",
+  "dto": "mapstruct",
+  "pagination": "pagination",
+  "service": "serviceClass",
+  "jpaMetamodelFiltering": false,
+  "fluentMethods": true,
+  "readOnly": false,
+  "embedded": false,
+  "applications": ["udam"],
+  "microserviceName": "udam",
+  "clientRootFolder": "udam",
+  "databaseType": "sql",
+  "changelogDate": "20211013094104"
+}

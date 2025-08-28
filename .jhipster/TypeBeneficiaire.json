@@ -1,0 +1,47 @@
+{
+  "name": "TypeBeneficiaire",
+  "fields": [
+    {
+      "fieldName": "code",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "libelle",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "structureId",
+      "fieldType": "Long"
+    },
+    {
+      "fieldName": "userInsertId",
+      "fieldType": "Long"
+    },
+    {
+      "fieldName": "userUpdateId",
+      "fieldType": "Long"
+    },
+    {
+      "fieldName": "dateInsert",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "dateUpdate",
+      "fieldType": "Instant"
+    }
+  ],
+  "relationships": [],
+  "entityTableName": "type_beneficiaire",
+  "dto": "mapstruct",
+  "pagination": "pagination",
+  "service": "serviceClass",
+  "jpaMetamodelFiltering": false,
+  "fluentMethods": true,
+  "readOnly": false,
+  "embedded": false,
+  "applications": ["udam"],
+  "microserviceName": "udam",
+  "clientRootFolder": "udam",
+  "databaseType": "sql",
+  "changelogDate": "20211013094804"
+}

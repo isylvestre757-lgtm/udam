@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<databaseChangeLog
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.3.xsd">
+    <!--
+        Added the constraints for entity DetailVisite.
+    -->
+    <changeSet id="20211013095004-2" author="jhipster">
+
+        <addForeignKeyConstraint baseColumnNames="visite_id"
+                                 baseTableName="detail_visite"
+                                 constraintName="fk_detail_visite__visite_id"
+                                 referencedColumnNames="id"
+                                 referencedTableName="visite"/>
+    </changeSet>
+</databaseChangeLog>

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<databaseChangeLog
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.3.xsd">
+    <!--
+        Added the constraints for entity DetailConvention.
+    -->
+    <changeSet id="20211013094704-2" author="jhipster">
+
+        <addForeignKeyConstraint baseColumnNames="convention_id"
+                                 baseTableName="detail_convention"
+                                 constraintName="fk_detail_convention__convention_id"
+                                 referencedColumnNames="id"
+                                 referencedTableName="convention"/>
+    </changeSet>
+</databaseChangeLog>

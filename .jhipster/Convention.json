@@ -1,0 +1,57 @@
+{
+  "name": "Convention",
+  "fields": [
+    {
+      "fieldName": "etat",
+      "fieldType": "String"
+    },
+    {
+      "fieldName": "userInsertId",
+      "fieldType": "Long"
+    },
+    {
+      "fieldName": "userUpdateId",
+      "fieldType": "Long"
+    },
+    {
+      "fieldName": "dateInsert",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "dateUpdate",
+      "fieldType": "Instant"
+    },
+    {
+      "fieldName": "caution",
+      "fieldType": "Double",
+      "fieldValidateRules": []
+    },
+    {
+      "fieldName": "denomination",
+      "fieldType": "String",
+      "fieldValidateRules": []
+    },
+    {
+      "fieldName": "structure_id",
+      "fieldType": "Long"
+    },
+    {
+      "fieldName": "prestataire_id",
+      "fieldType": "Long"
+    }
+  ],
+  "relationships": [],
+  "entityTableName": "convention",
+  "dto": "mapstruct",
+  "pagination": "pagination",
+  "service": "serviceClass",
+  "jpaMetamodelFiltering": false,
+  "fluentMethods": true,
+  "readOnly": false,
+  "embedded": false,
+  "applications": ["udam"],
+  "microserviceName": "udam",
+  "clientRootFolder": "udam",
+  "databaseType": "sql",
+  "changelogDate": "20211013094604"
+}

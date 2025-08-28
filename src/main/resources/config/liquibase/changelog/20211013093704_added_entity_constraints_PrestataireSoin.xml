@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<databaseChangeLog
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.3.xsd">
+    <!--
+        Added the constraints for entity PrestataireSoin.
+    -->
+    <changeSet id="20211013093704-2" author="jhipster">
+
+        <addForeignKeyConstraint baseColumnNames="profil_prestatire_id"
+                                 baseTableName="prestataire_soin"
+                                 constraintName="fk_prestataire_soin__profil_prestatire_id"
+                                 referencedColumnNames="id"
+                                 referencedTableName="profil_prestataire"/>
+    </changeSet>
+</databaseChangeLog>

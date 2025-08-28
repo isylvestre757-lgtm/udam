@@ -1,0 +1,32 @@
+{
+  "groups": [
+    {
+      "name": "application",
+      "type": "sn.cmu.udam.config.ApplicationProperties",
+      "sourceType": "sn.cmu.udam.config.ApplicationProperties"
+    }
+  ],
+  "properties": [
+    {
+      "name": "application.rest-url-admin",
+      "type": "java.lang.String",
+      "sourceType": "sn.cmu.udam.config.ApplicationProperties"
+    },
+    {
+      "name": "application.rest-url-finance",
+      "type": "java.lang.String",
+      "sourceType": "sn.cmu.udam.config.ApplicationProperties"
+    },
+    {
+      "name": "application.rest-url-gestudam",
+      "type": "java.lang.String",
+      "sourceType": "sn.cmu.udam.config.ApplicationProperties"
+    },
+    {
+      "name": "application.rest-url-sitfac",
+      "type": "java.lang.String",
+      "sourceType": "sn.cmu.udam.config.ApplicationProperties"
+    }
+  ],
+  "hints": []
+}

@@ -1,0 +1,25 @@
+{
+  "name": "DetailVisite",
+  "fields": [],
+  "relationships": [
+    {
+      "relationshipType": "many-to-one",
+      "otherEntityName": "visite",
+      "otherEntityRelationshipName": "detailVisite",
+      "relationshipName": "visite"
+    }
+  ],
+  "entityTableName": "detail_visite",
+  "dto": "mapstruct",
+  "pagination": "pagination",
+  "service": "serviceClass",
+  "jpaMetamodelFiltering": false,
+  "fluentMethods": true,
+  "readOnly": false,
+  "embedded": false,
+  "applications": ["udam"],
+  "microserviceName": "udam",
+  "clientRootFolder": "udam",
+  "databaseType": "sql",
+  "changelogDate": "20211013095004"
+}

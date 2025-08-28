@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<databaseChangeLog
+    xmlns="http://www.liquibase.org/xml/ns/dbchangelog"
+    xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+    xsi:schemaLocation="http://www.liquibase.org/xml/ns/dbchangelog http://www.liquibase.org/xml/ns/dbchangelog/dbchangelog-4.3.xsd">
+
+    <property name="now" value="now()" dbms="h2"/>
+    <property name="now" value="now()" dbms="mysql, mariadb"/>
+    <property name="floatType" value="float4" dbms="postgresql, h2"/>
+    <property name="floatType" value="float" dbms="mysql, oracle, mssql, mariadb"/>
+    <property name="clobType" value="clob" dbms="h2"/>
+    <property name="clobType" value="clob" dbms="mysql, oracle, mssql, mariadb, postgresql"/>
+    <property name="uuidType" value="varchar(36)" dbms="h2, mysql, mariadb"/>
+    <property name="datetimeType" value="datetime(6)" dbms="mysql, mariadb"/>
+    <property name="datetimeType" value="datetime" dbms="oracle, mssql, postgresql, h2"/>
+
+    <include file="config/liquibase/changelog/00000000000000_initial_schema.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013092804_added_entity_Beneficiaire.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013092904_added_entity_Adhesion.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013093004_added_entity_Relation.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013093104_added_entity_Groupe.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013093204_added_entity_TypeGroupe.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013093304_added_entity_Transfert.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013093404_added_entity_CouponGarantie.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013093504_added_entity_Carte.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013093604_added_entity_ProfilPrestataire.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013093704_added_entity_PrestataireSoin.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013093804_added_entity_Ordonnance.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013093904_added_entity_DetailOrdonnance.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013094004_added_entity_Pharmacie.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013094104_added_entity_BonPharmacie.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013094204_added_entity_Cotisation.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013094304_added_entity_TypeCotisation.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013094404_added_entity_Intervalle.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013094504_added_entity_Option.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013094604_added_entity_Convention.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013094704_added_entity_DetailConvention.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013094804_added_entity_TypeBeneficiaire.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013094904_added_entity_Visite.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013095004_added_entity_DetailVisite.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013095104_added_entity_Traitement.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013095204_added_entity_TypeTraitement.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013095304_added_entity_PaquetSoin.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013095404_added_entity_TarificationForfaitaire.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013095504_added_entity_TraitementOrdonnance.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013095604_added_entity_TypePiece.xml" relativeToChangelogFile="false"/>
+    <!-- jhipster-needle-liquibase-add-changelog - JHipster will add liquibase changelogs here -->
+    <include file="config/liquibase/changelog/20211013092804_added_entity_constraints_Beneficiaire.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013092904_added_entity_constraints_Adhesion.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013093004_added_entity_constraints_Relation.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013093104_added_entity_constraints_Groupe.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013093304_added_entity_constraints_Transfert.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013093404_added_entity_constraints_CouponGarantie.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013093504_added_entity_constraints_Carte.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013093704_added_entity_constraints_PrestataireSoin.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013093804_added_entity_constraints_Ordonnance.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013093904_added_entity_constraints_DetailOrdonnance.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013094104_added_entity_constraints_BonPharmacie.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013094204_added_entity_constraints_Cotisation.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013094304_added_entity_constraints_TypeCotisation.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013094704_added_entity_constraints_DetailConvention.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013095004_added_entity_constraints_DetailVisite.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013095104_added_entity_constraints_Traitement.xml" relativeToChangelogFile="false"/>
+    <include file="config/liquibase/changelog/20211013095504_added_entity_constraints_TraitementOrdonnance.xml" relativeToChangelogFile="false"/>
+    <!-- jhipster-needle-liquibase-add-constraints-changelog - JHipster will add liquibase constraints changelogs here -->
+    <!-- jhipster-needle-liquibase-add-incremental-changelog - JHipster will add incremental liquibase changelogs here -->
+</databaseChangeLog>
